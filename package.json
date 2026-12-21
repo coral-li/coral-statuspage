@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@upptime/graphs": "1.2.34",
-    "sharp": "^0.35.5",
+    "sharp": "^0.35.6",
     "js-yaml": "^4.3.2"
   },
   "overrides": {
