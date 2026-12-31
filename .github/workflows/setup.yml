@@ -61,7 +61,7 @@ jobs:
           workflow: Graphs CI
           token: ${{ steps.app_token.outputs.token || secrets.GH_PAT || github.token }}
       - name: Setup Node.js for graphs and site generation
-        uses: actions/setup-node@v7.1.0
+        uses: actions/setup-node@v7.2.0
         with:
           node-version-file: .nvmrc
       - name: Install and verify graph tooling
